@@ -8,6 +8,7 @@
     <title>Labs</title>
     <!-- This connects the CSS file so the website can have colors and other styles -->
     <link rel="stylesheet" href="style.css">
+      <script src="script.js" defer></script>
 </head>
 
 <body>
@@ -28,21 +29,24 @@
     <main>
         <section>
             <h2></h2>
-            <iframe width="1200" height="800"
+            <iframe id = "GravityLab" width="1200" height="800"
                 src="https://phet.colorado.edu/sims/html/energy-skate-park/latest/energy-skate-park_all.html"
-                allow="autoplay accelerometer gyroscope">
+                allow="autoplay accelerometer gyroscope" hidden>
             </iframe>
 
         </section>
          <h3></h3>
-         <iframe width="1200" height="800"
+         <iframe id = "SpringLab" width="1200" height="800"
                 src="https://phet.colorado.edu/sims/html/hookes-law/latest/hookes-law_all.html"
-                allow="autoplay accelerometer gyroscope">
+                allow="autoplay accelerometer gyroscope" hidden>
             </iframe>
         <section>
-
         </section>
-
+        <button onclick = "PotentialEnergyButton()">Potentail gravitational energy</button>
+        <div id= "PotentialEnergyButton()"></div>
+        <button onclick = "PotentialSpringButton()">Potentail Spring energy</button>
+        <div id= "PotentialSpringButton()"></div>
+        
     </main>
 
 

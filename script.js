@@ -65,3 +65,16 @@ function calculateElastic() {
         result.textContent = showAnswer(Math.sqrt(energy / (0.5 * spring)), "m");
     }
 }
+
+function PotentialEnergyButton() {
+    //This one gets the iframe, finds the id
+    const Gravityframe = document.getElementById("GravityLab");
+    //This allows that when pressed, if turn flase cuasing to be true.
+    Gravityframe.hidden = !Gravityframe.hidden;
+}
+function PotentialSpringButton(){
+    //This one gets the iframe, finds the id
+    const Potentialframe = document.getElementById("SpringLab");
+    //This allows that when pressed, if turn flase cuasing to be true.
+    Potentialframe.hidden = !Potentialframe.hidden;
+}
