@@ -7,6 +7,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Practice Exam</title>
     <link rel="stylesheet" href="style.css">
+    <!-- defer lets the page load before the button functions run. -->
+    <script src="script.js" defer></script>
 </head>
 
 <body>
@@ -31,82 +33,104 @@
 
         <section>
             <h3>Question 1: What is the formula for gravitational potential energy?</h3>
-            <label><input type="radio" name="q1"> A</label>
-            <label><input type="radio" name="q1"> B</label>
-            <label><input type="radio" name="q1"> C</label>
-            <label><input type="radio" name="q1"> D</label>
+            <!-- type="radio" makes a choice button. The shared name lets you pick one answer. -->
+            <label><input type="radio" name="q1"> A. ½mv²</label>
+            <label><input type="radio" name="q1" id="q1-correct"> B. mgh</label>
+            <label><input type="radio" name="q1"> C. mg</label>
+            <label><input type="radio" name="q1"> D. ½kx²</label>
+            <!-- onclick runs the function that checks this question. -->
+            <button type="button" onclick="checkQuestion1()">Check answer</button>
+            <p id="q1-feedback"></p>
         </section>
 
         <section>
             <h3>Question 2: What happens to gravitational potential energy when height increases?</h3>
-            <label><input type="radio" name="q2"> A</label>
-            <label><input type="radio" name="q2"> B</label>
-            <label><input type="radio" name="q2"> C</label>
-            <label><input type="radio" name="q2"> D</label>
+            <label><input type="radio" name="q2"> A. It stays the same.</label>
+            <label><input type="radio" name="q2"> B. It doubles.</label>
+            <label><input type="radio" name="q2" id="q2-correct"> C. It increases when mass and gravity stay the same.</label>
+            <label><input type="radio" name="q2"> D. It increases ninefold.</label>
+            <button type="button" onclick="checkQuestion2()">Check answer</button>
+            <p id="q2-feedback"></p>
         </section>
 
         <section>
             <h3>Question 3: What is the formula for elastic potential energy?</h3>
-            <label><input type="radio" name="q3"> A</label>
-            <label><input type="radio" name="q3"> B</label>
-            <label><input type="radio" name="q3"> C</label>
-            <label><input type="radio" name="q3"> D</label>
+            <label><input type="radio" name="q3" id="q3-correct"> A. ½kx²</label>
+            <label><input type="radio" name="q3"> B. kx</label>
+            <label><input type="radio" name="q3"> C. mgh</label>
+            <label><input type="radio" name="q3"> D. ½k²x</label>
+            <button type="button" onclick="checkQuestion3()">Check answer</button>
+            <p id="q3-feedback"></p>
         </section>
 
         <section>
             <h3>Question 4: What does the spring constant (k) represent?</h3>
-            <label><input type="radio" name="q4"> A</label>
-            <label><input type="radio" name="q4"> B</label>
-            <label><input type="radio" name="q4"> C</label>
-            <label><input type="radio" name="q4"> D</label>
+            <label><input type="radio" name="q4"> A. Length</label>
+            <label><input type="radio" name="q4"> B. Mass</label>
+            <label><input type="radio" name="q4"> C. Temperature</label>
+            <label><input type="radio" name="q4" id="q4-correct"> D. Stiffness</label>
+            <button type="button" onclick="checkQuestion4()">Check answer</button>
+            <p id="q4-feedback"></p>
         </section>
 
         <section>
             <h3>Question 5: What is the unit of potential energy?</h3>
-            <label><input type="radio" name="q5"> A</label>
-            <label><input type="radio" name="q5"> B</label>
-            <label><input type="radio" name="q5"> C</label>
-            <label><input type="radio" name="q5"> D</label>
+            <label><input type="radio" name="q5"> A. Newton (N)</label>
+            <label><input type="radio" name="q5" id="q5-correct"> B. Joule (J)</label>
+            <label><input type="radio" name="q5"> C. Kilogram (kg)</label>
+            <label><input type="radio" name="q5"> D. Meter (m)</label>
+            <button type="button" onclick="checkQuestion5()">Check answer</button>
+            <p id="q5-feedback"></p>
         </section>
 
         <section>
             <h3>Question 6: What happens to elastic potential energy if a spring's stretch doubles?</h3>
-            <label><input type="radio" name="q6"> A</label>
-            <label><input type="radio" name="q6"> B</label>
-            <label><input type="radio" name="q6"> C</label>
-            <label><input type="radio" name="q6"> D</label>
+            <label><input type="radio" name="q6"> A. Half as much</label>
+            <label><input type="radio" name="q6"> B. Twice as much</label>
+            <label><input type="radio" name="q6" id="q6-correct"> C. Four times as much</label>
+            <label><input type="radio" name="q6"> D. The same amount</label>
+            <button type="button" onclick="checkQuestion6()">Check answer</button>
+            <p id="q6-feedback"></p>
         </section>
 
         <section>
             <h3>Question 7: Which factor does NOT directly affect gravitational potential energy?</h3>
-            <label><input type="radio" name="q7"> A</label>
-            <label><input type="radio" name="q7"> B</label>
-            <label><input type="radio" name="q7"> C</label>
-            <label><input type="radio" name="q7"> D</label>
+            <label><input type="radio" name="q7" id="q7-correct"> A. The object's speed</label>
+            <label><input type="radio" name="q7"> B. The object's mass</label>
+            <label><input type="radio" name="q7"> C. The height above the reference level</label>
+            <label><input type="radio" name="q7"> D. The local gravitational acceleration</label>
+            <button type="button" onclick="checkQuestion7()">Check answer</button>
+            <p id="q7-feedback"></p>
         </section>
 
         <section>
             <h3>Question 8: What does x represent in the elastic potential energy formula?</h3>
-            <label><input type="radio" name="q8"> A</label>
-            <label><input type="radio" name="q8"> B</label>
-            <label><input type="radio" name="q8"> C</label>
-            <label><input type="radio" name="q8"> D</label>
+            <label><input type="radio" name="q8"> A. Total stretched length</label>
+            <label><input type="radio" name="q8"> B. Relaxed length</label>
+            <label><input type="radio" name="q8"> C. Spring constant</label>
+            <label><input type="radio" name="q8" id="q8-correct"> D. Change from the relaxed length</label>
+            <button type="button" onclick="checkQuestion8()">Check answer</button>
+            <p id="q8-feedback"></p>
         </section>
 
         <section>
             <h3>Question 9: What happens to gravitational potential energy if mass doubles?</h3>
-            <label><input type="radio" name="q9"> A</label>
-            <label><input type="radio" name="q9"> B</label>
-            <label><input type="radio" name="q9"> C</label>
-            <label><input type="radio" name="q9"> D</label>
+            <label><input type="radio" name="q9"> A. Half as much</label>
+            <label><input type="radio" name="q9" id="q9-correct"> B. Twice as much</label>
+            <label><input type="radio" name="q9"> C. Four times as much</label>
+            <label><input type="radio" name="q9"> D. The same amount</label>
+            <button type="button" onclick="checkQuestion9()">Check answer</button>
+            <p id="q9-feedback"></p>
         </section>
 
         <section>
             <h3>Question 10: Which object has elastic potential energy?</h3>
-            <label><input type="radio" name="q10"> A</label>
-            <label><input type="radio" name="q10"> B</label>
-            <label><input type="radio" name="q10"> C</label>
-            <label><input type="radio" name="q10"> D</label>
+            <label><input type="radio" name="q10"> A. A ball rolling across a floor</label>
+            <label><input type="radio" name="q10"> B. A lamp resting on a table</label>
+            <label><input type="radio" name="q10" id="q10-correct"> C. A spring compressed in a toy</label>
+            <label><input type="radio" name="q10"> D. A stone falling through the air</label>
+            <button type="button" onclick="checkQuestion10()">Check answer</button>
+            <p id="q10-feedback"></p>
         </section>
 
         <h2>Free Response Questions</h2>
@@ -117,7 +141,10 @@
                 m/s².</p>
 
             <label for="frq1">Potential Energy (J):</label>
+            <!-- type="number" makes a number box. The default step of 1 works for these whole-number answers. -->
             <input type="number" id="frq1">
+            <button type="button" onclick="checkQuestion11()">Check answer</button>
+            <p id="q11-feedback"></p>
         </section>
 
         <section>
@@ -127,6 +154,8 @@
 
             <label for="frq2">Potential Energy (J):</label>
             <input type="number" id="frq2">
+            <button type="button" onclick="checkQuestion12()">Check answer</button>
+            <p id="q12-feedback"></p>
         </section>
 
         <section>
@@ -136,6 +165,8 @@
 
             <label for="frq3">Mass (kg):</label>
             <input type="number" id="frq3">
+            <button type="button" onclick="checkQuestion13()">Check answer</button>
+            <p id="q13-feedback"></p>
         </section>
 
         <section>
@@ -145,6 +176,8 @@
 
             <label for="frq4">Spring Constant (N/m):</label>
             <input type="number" id="frq4">
+            <button type="button" onclick="checkQuestion14()">Check answer</button>
+            <p id="q14-feedback"></p>
         </section>
 
     </main>

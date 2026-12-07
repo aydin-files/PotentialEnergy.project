@@ -65,3 +65,17 @@ footer {
     text-align: center;
     padding: 10px;
 }
+/* Buttons can have a class or ID. Here, the CSS picks out each button
+   by the function name in its onclick attribute, which is already in the HTML. */
+button[onclick="PotentialEnergyButton()"],
+button[onclick="PotentialSpringButton()"] {
+    display: block;   /* Puts each button on its own line. */
+    margin: 8px auto; /* Equal left and right margins center each button. */
+}
+/* Only style a visible lab so it stays hidden until its button is clicked. */
+#SpringLab:not([hidden]),
+#GravityLab:not([hidden]) {
+    display: block;  /* Put the iframe on its own line. */
+    margin: 0 auto;  /* Center it with equal space on both sides. */
+    max-width: 100%; /* Let it fit on smaller screens. */
+}
