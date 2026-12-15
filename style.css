@@ -1,33 +1,50 @@
-
 /* Changes the background and text of the website */
 body {
+    /* Uses the hex color to determine the background color */
     background-color: #252d38;
+
+    /* Changes the default text color to white */
     color: white;
+
+    /* Changes the font to Arial, and if Arial isn't available uses a sans-serif font */
     font-family: Arial, sans-serif;
+
+    /* Removes the extra space around the outside of the website */
     margin: 0;
 }
 
 /* Styles the top of the home page */
 header {
+    /* Allows the text to be displayed in the center */
     text-align: center;
+
+    /* Adds 20 pixels of space inside the header */
     padding: 20px;
 }
 
 /* Changes the navigation bar background */
 nav {
     background-color: #394554;
+
+    /* Adds space inside the navigation bar */
     padding: 15px;
+
+    /* Centers the navigation links */
     text-align: center;
 }
 
 /* Changes the navigation links */
 nav a {
+    /* nav a basically only changes the links that are within nav */
     color: white;
+
+    /* Adds space around each of the links so they aren't right next to each other */
     margin: 15px;
 }
 
 /* Changes link color when hovering */
 nav a:hover {
+    /* hover basically changes the color when the user puts their mouse over the link */
     color: lightblue;
 }
 
@@ -38,12 +55,16 @@ main {
 
 /* Adds spacing to each section */
 section {
+    /* Margin adds space outside of the section */
     margin: 20px;
+
+    /* Padding adds space inside of the section */
     padding: 15px;
 }
 
 /* Changes heading text colors */
 h1, h2 {
+    /* The comma allows me to change both h1 and h2 without having to make separate ones */
     color: white;
 }
 
@@ -54,7 +75,10 @@ p {
 
 /* Changes the size of the image */
 img {
+    /* Sets the original width of the image to 500 pixels */
     width: 500px;
+
+    /* max-width makes it so that the image doesn't go outside the space available on the website */
     max-width: 100%;
 }
 
@@ -62,19 +86,31 @@ img {
 footer {
     background-color: #394554;
     color: white;
+
+    /* Centers the text at the bottom of the website */
     text-align: center;
+
+    /* Adds 10 pixels of space within the footer */
     padding: 10px;
 }
+
 /* Buttons can have a class or ID. Here, the CSS picks out each button
    by the function name in its onclick attribute, which is already in the HTML. */
 button[onclick="PotentialEnergyButton()"],
 button[onclick="PotentialSpringButton()"] {
+
     display: block;   /* Puts each button on its own line. */
     margin: 8px auto; /* Equal left and right margins center each button. */
 }
+
 /* Only style a visible lab so it stays hidden until its button is clicked. */
+
+/* The # basically allows CSS to find a specific element using its id */
+/* :not([hidden]) makes it so that these styles only apply when the lab isn't hidden */
+/* Without this, display block could cause the lab to be displayed even when hidden */
 #SpringLab:not([hidden]),
 #GravityLab:not([hidden]) {
+
     display: block;  /* Put the iframe on its own line. */
     margin: 0 auto;  /* Center it with equal space on both sides. */
     max-width: 100%; /* Let it fit on smaller screens. */

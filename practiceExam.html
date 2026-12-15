@@ -6,7 +6,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Practice Exam</title>
+
+    <!-- Connects the CSS file so this page has the same design as the other pages -->
     <link rel="stylesheet" href="style.css">
+
     <!-- defer lets the page load before the button functions run. -->
     <script src="script.js" defer></script>
 </head>
@@ -31,30 +34,42 @@
     <main>
         <h2>Multiple Choice Questions</h2>
 
+        <!-- Each section basically separates each question from the other questions -->
         <section>
             <h3>Question 1: What is the formula for gravitational potential energy?</h3>
+
             <!-- type="radio" makes a choice button. The shared name lets you pick one answer. -->
+            <!-- The id q1-correct allows JavaScript to find which one of the choices is the correct answer -->
             <label><input type="radio" name="q1"> A. ½mv²</label>
             <label><input type="radio" name="q1" id="q1-correct"> B. mgh</label>
             <label><input type="radio" name="q1"> C. mg</label>
             <label><input type="radio" name="q1"> D. ½kx²</label>
+
             <!-- onclick runs the function that checks this question. -->
             <button type="button" onclick="checkQuestion1()">Check answer</button>
+
+            <!-- This paragraph is originally empty until JavaScript displays the feedback within it -->
             <p id="q1-feedback"></p>
         </section>
 
         <section>
             <h3>Question 2: What happens to gravitational potential energy when height increases?</h3>
+
+            <!-- The name is now q2 so the user can select an answer without changing their answer for question 1 -->
             <label><input type="radio" name="q2"> A. It stays the same.</label>
             <label><input type="radio" name="q2"> B. It doubles.</label>
             <label><input type="radio" name="q2" id="q2-correct"> C. It increases when mass and gravity stay the same.</label>
             <label><input type="radio" name="q2"> D. It increases ninefold.</label>
+
+            <!-- Runs the function specifically made for question 2 -->
             <button type="button" onclick="checkQuestion2()">Check answer</button>
             <p id="q2-feedback"></p>
         </section>
 
         <section>
             <h3>Question 3: What is the formula for elastic potential energy?</h3>
+
+            <!-- JavaScript uses q3-correct to check whether the user selected A -->
             <label><input type="radio" name="q3" id="q3-correct"> A. ½kx²</label>
             <label><input type="radio" name="q3"> B. kx</label>
             <label><input type="radio" name="q3"> C. mgh</label>
@@ -69,6 +84,8 @@
             <label><input type="radio" name="q4"> B. Mass</label>
             <label><input type="radio" name="q4"> C. Temperature</label>
             <label><input type="radio" name="q4" id="q4-correct"> D. Stiffness</label>
+
+            <!-- This button runs the function and displays the feedback in q4-feedback -->
             <button type="button" onclick="checkQuestion4()">Check answer</button>
             <p id="q4-feedback"></p>
         </section>
@@ -133,6 +150,7 @@
             <p id="q10-feedback"></p>
         </section>
 
+        <!-- Instead of selecting an answer, the FRQs allow the user to input their own numerical answer -->
         <h2>Free Response Questions</h2>
 
         <section>
@@ -141,9 +159,15 @@
                 m/s².</p>
 
             <label for="frq1">Potential Energy (J):</label>
+
             <!-- type="number" makes a number box. The default step of 1 works for these whole-number answers. -->
+            <!-- The id allows JavaScript to find the number that the user inputted -->
             <input type="number" id="frq1">
+
+            <!-- Runs the function that compares the user's numerical answer to the actual answer -->
             <button type="button" onclick="checkQuestion11()">Check answer</button>
+
+            <!-- This displays whether the user got the answer correct or incorrect -->
             <p id="q11-feedback"></p>
         </section>
 
@@ -152,6 +176,7 @@
             <p>A spring has a spring constant of 200 N/m and is compressed by 0.5 meters. Calculate its elastic
                 potential energy.</p>
 
+            <!-- Gets the potential energy calculated by the user -->
             <label for="frq2">Potential Energy (J):</label>
             <input type="number" id="frq2">
             <button type="button" onclick="checkQuestion12()">Check answer</button>
@@ -163,6 +188,7 @@
             <p>An object has 980 J of gravitational potential energy at a height of 20 meters. Find its mass using g =
                 9.8 m/s².</p>
 
+            <!-- Instead of getting potential energy, this one gets the mass calculated by the user -->
             <label for="frq3">Mass (kg):</label>
             <input type="number" id="frq3">
             <button type="button" onclick="checkQuestion13()">Check answer</button>
@@ -174,6 +200,7 @@
             <p>A spring stores 40 J of elastic potential energy when compressed by 0.4 meters. Calculate its spring
                 constant.</p>
 
+            <!-- Gets the spring constant calculated by the user and runs the last question function -->
             <label for="frq4">Spring Constant (N/m):</label>
             <input type="number" id="frq4">
             <button type="button" onclick="checkQuestion14()">Check answer</button>

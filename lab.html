@@ -8,6 +8,8 @@
     <title>Labs</title>
     <!-- This connects the CSS file so the website can have colors and other styles -->
     <link rel="stylesheet" href="style.css">
+
+    <!-- This connects the JavaScript which allows the buttons to show and hide the labs -->
       <script src="script.js" defer></script>
 </head>
 
@@ -22,40 +24,51 @@
             <a href="practiceExam.html">Practice Exam</a>
             <a href="credits.html">Credits</a>
         </nav>
+
         <h1>Welcome to Labs</h1>
         <p>This page allows you to see what happens to a object depending on the potential energy</p>
         <P>Please slect which potential energy you would want to look at</P>
     </header>
+
     <main>
+
+        <!-- onclick basically runs the function within JavaScript when the user presses the button -->
          <button onclick = "PotentialEnergyButton()">Potentail gravitational energy</button>
         <div id= "PotentialEnergyButton()"></div>
+
+        <!-- This button does the same thing but runs the function for the spring lab -->
         <button onclick = "PotentialSpringButton()">Potentail Spring energy</button>
         <div id= "PotentialSpringButton()"></div>
+
         <section>
             <h2></h2>
+
+            <!-- iframe allows me to use the PhET lab within my own website -->
+            <!-- The id allows JavaScript to find this specific iframe when the button is pressed -->
+            <!-- Width and height basically determine how large the lab will be on the website -->
+            <!-- hidden makes the lab not appear when the website first loads -->
             <iframe id = "GravityLab" width="1200" height="800"
                 src="https://phet.colorado.edu/sims/html/energy-skate-park/latest/energy-skate-park_all.html"
                 allow="autoplay accelerometer gyroscope" hidden>
             </iframe>
 
         </section>
+
          <h3></h3>
-         // hidden...
+
+         <!-- hidden basically makes it so that the spring lab isn't displayed when the user first opens the website -->
+         <!-- When the user presses the button, JavaScript changes hidden from true to false, allowing the lab to be displayed -->
+         <!-- If the user presses the button again, hidden changes back to true, causing the lab to disappear -->
+         <!-- allow gives the iframe permission to use autoplay and certain device motion features -->
          <iframe id = "SpringLab" width="1200" height="800"
                 src="https://phet.colorado.edu/sims/html/hookes-law/latest/hookes-law_all.html"
                 allow="autoplay accelerometer gyroscope" hidden>
             </iframe>
+
         <section>
         </section>
-       
-        
+
     </main>
-
-
-
-
-
-
 
     <footer>
 
