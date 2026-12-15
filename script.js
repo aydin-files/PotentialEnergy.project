@@ -1,5 +1,5 @@
-// Read the number in a box. Use null to keep track of a blank box.
-// Read the input with this ID. A blank box gives us null.
+// Read the number in a box use null to keep track of a blank box
+// Read the input with this ID a blank box gives us null
 function readNumber(id) {
     const text = document.getElementById(id).value;
 
@@ -14,7 +14,10 @@ function readNumber(id) {
 function countBlanks(calculatorValues) {
     let blanks = 0;
 
-    // Check one value at a time. Each null means one box was left blank.
+    // Check one value at a time of each of the boxes
+    // If a value is null, blank increases by 1
+    // EX: box1 = 3 ; box2 = "" (null); box3 = 4 ; blanck updates to value 1.
+
     for (const boxValue of calculatorValues) {
         if (boxValue === null) {
             blanks = blanks + 1;
@@ -32,7 +35,9 @@ function calculateGravity() {
 
     // Find the <output> in the HTML where the gravity answer goes.
     const result = document.getElementById("gravity-result");
-
+    //Goes back to the "countBlancks" and reads the inputs for values,
+    //If null, adds blank so 1!=1, but if more values have null, 2!=1;
+    // error occurs and forces user to go back and fix.
     if (countBlanks([energy, mass, height, gravity]) !== 1) {
         // Show the message on the page. Then stop until the user tries again.
         result.textContent = "Leave exactly one box blank.";
